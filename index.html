@@ -1,330 +1,740 @@
 <!DOCTYPE html>
-<html class="no-js">
-    <head>
-        <meta charset="utf-8" />
-        <meta
-            http-equiv="X-UA-Compatible"
-            content="IE=edge,chrome=1"
-        />
-        <title>Onboarding Ukraine</title>
-        <meta
-            name="viewport"
-            content="width=device-width, initial-scale=1"
-        />
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Onboarding Ukraine</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-        <link
-            rel="stylesheet"
-            href="css/bootstrap.min.css"
-        />
-        <link
-            rel="stylesheet"
-            href="css/bootstrap-theme.min.css"
-        />
-        <link
-            href="https://fonts.googleapis.com/css?family=Kreon:300,400,700"
-            rel="stylesheet"
-        />
-        <link
-            href="https://fonts.googleapis.com/css?family=Pacifico"
-            rel="stylesheet"
-        />
-        <link
-            href="css/ionicons.min.css"
-            rel="stylesheet"
-        />
-        <link
-            rel="stylesheet"
-            href="css/main.css"
-        />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="css/ionicons.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="https://c    </section>om/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+    <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
+  </head>
 
-        <script src="js/vendor/modernizr-2.6.2-respond-1.1.0.min.js"></script>
-    </head>
-    <body
-        data-spy="scroll"
-        data-target="#menu"
-        data-offset="80"
-    >
-        <div
-            id="menu"
-            class="navbar navbar-inverse navbar-fixed-top"
-            role="navigation"
-        >
-            <div class="container">
-                <div class="navbar-header">
-                    <button
-                        type="button"
-                        class="navbar-toggle"
-                        data-toggle="collapse"
-                        data-target=".navbar-collapse"
-                    >
-                        <span class="sr-only">Toggle navigation</span>
-                        <i class="ion-navicon"></i>
-                    </button>
-                    <a
-                        class="navbar-brand"
-                        href="#header"
-                        ><h2>Onboarding Ukraine</h2></a
-                    >
-                </div>
-                <div class="navbar-collapse collapse">
-                    <ul class="nav navbar-nav navbar-right">
-                        <li><a href="#audience">Who are we for?</a></li>
-                        <li><a href="#about">Who are we?</a></li>
-                        <li><a href="#testimonials">Testimonials</a></li>
-                        <li><a href="#services">Support Packages</a></li>
-                        <li><a href="#footer">Contact</a></li>
-                    </ul>
+  <body data-spy="scroll" data-target="#menu" data-offset="80" >
+    <nav id="menu" class="navbar navbar-expand-lg navbar-dark fixed-top">
+      <div class="container header-container">
+        <a class="navbar-brand" href="#header">
+          <img src="img/logo.svg" alt="Onboarding Ukraine" class="logo-img">
+        </a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#header">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#services">Service</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#testimonials">Client</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#footer">Contact</a>
+            </li>
+          </ul>
+          <button class="btn btn-outline-light btn-sm ml-3" data-toggle="modal" data-target="#calendlyModal">
+            Talk to an assistant now
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <header id="header">
+      <div class="container h-100">
+        <div class="row h-100 align-items-end">
+          <div class="col-lg-12">
+            <div class="hero-content text-white text-center">
+              <h1 class="hero-title mb-4">Personal and Business Support of guests arriving to Ukraine</h1>
+              <p class="hero-subtitle mb-5">Your true family away from Home</p>
+              <div class="hero-buttons">
+                <a href="#services" class="btn btn-primary btn-lg me-3">Explore our services</a>
+                <button class="btn btn-outline-light btn-lg" data-toggle="modal" data-target="#calendlyModal">
+                  Talk to an assistant now
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section id="audience" class="dark-wrapper" style="background: #000; color: white;">
+      <div class="container inner">
+        <h2 class="section-title text-center mb-3">Who we are for</h2>
+        <p class="text-center mb-5" style="font-size: 1.1rem; opacity: 0.8;">We help those who come to Ukraine feel at home from day one:</p>
+        <div class="row audience-cards">
+          <div class="col-lg-4 col-md-6 mb-4" style="padding: 20px; padding-right: 0px;">
+            <div class="audience-card">
+              <div class="card-image">
+                <img src="img/expats.svg" alt="Expats" class="img-fluid" />
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 mb-4" style="padding: 20px; padding-right: 0px;">
+            <div class="audience-card">
+              <div class="card-image">
+                <img src="img/freelancers.svg" alt="Freelancers & Talents" class="img-fluid" />
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 mb-4" style="padding: 20px; padding-right: 0px;">
+            <div class="audience-card">
+              <div class="card-image">
+                <img src="img/tourist.svg" alt="Long-term Tourists" class="img-fluid" />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row audience-descriptions">
+            <div class="col-12">
+                <div class="description-block">
                 </div>
             </div>
         </div>
+      </div>
+    </section>
 
-        <div id="header">
-            <div class="bg-overlay"></div>
-            <div class="center text-center">
-                <div class="container">
-                    <div class="banner">
-                        <h1 class="condensed">ONBOARDING UKRAINE</h1>
-                        <h4 class="subtitle">Personal and Business Support of guests arriving to Ukraine</h4>
-                        <p class="lead">------ YOUR TRUE FAMILY AWAY FROM HOME ------</p>
-                    </div>
+    <section id="services" class="dark-wrapper" style="background: #000; color: white;">
+      <div class="container inner text-center">
+        <h2 class="section-title mb-3">Support Packages</h2>
+        <p class="mb-5" style="font-size: 1.1rem; opacity: 0.8;">What support packages do we provide?</p>
+        <div class="row">
+          <div class="col-lg-6">
+            <div class="support-package">
+              <h3 class="package-title mb-4">Personal Services:</h3>
+              <div class="package-accordion">
+                <div class="accordion-item">
+                  <div class="accordion-header">
+                    <span>Accommodation search (temporarily/permanent)</span>
+                  </div>
                 </div>
+                <div class="accordion-item">
+                  <div class="accordion-header">
+                    <span>House maintenance (house staff, grocery shopping, etc.)</span>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <div class="accordion-header">
+                    <span>Leisure (restaurants reservation, booking events)</span>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <div class="accordion-header">
+                    <span>Personal research and shopping</span>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <div class="accordion-header">
+                    <span>Travel arrangements and itinerary</span>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <div class="accordion-header">
+                    <span>Events organization</span>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <div class="accordion-header">
+                    <span>Children/pet assistance</span>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <div class="accordion-header">
+                    <span>Legal/medical support etc.</span>
+                  </div>
+                </div>
+              </div>
             </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="support-package">
+              <h3 class="package-title mb-4">Business Support:</h3>
+              <div class="package-accordion">
+                <div class="accordion-item">
+                  <div class="accordion-header">
+                    <span>Executive & virtual assistance</span>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <div class="accordion-header">
+                    <span>CEO calendar, communication & travel management</span>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <div class="accordion-header">
+                    <span>Project coordination, light admin tasks</span>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <div class="accordion-header">
+                    <span>Office & team support</span>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <div class="accordion-header">
+                    <span>Event and meeting organization</span>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <div class="accordion-header">
+                    <span>Legal, HR, translation and accounting help</span>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <div class="accordion-header">
+                    <span>Systems creation for clarity and flow</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
+      </div>
+    </section> 
 
-        <section
-            id="audience"
-            class="cyan-wrapper"
-        >
-            <div class="container inner">
-                <h2 class="section-title text-center">Who are we for?</h2>
-                <div class="row audience-list">
-                    <div class="col-sm-4">
-                        <div class="audience-item">
-                            <i class="ion-ios7-globe-outline"></i>
-                            <h4>🌍 Relocators</h4>
-                            <p>Foreigners who decided to relocate to Ukraine (permanently or temporarily).</p>
-                        </div>
-                    </div>
-                    <div class="col-sm-4">
-                        <div class="audience-item">
-                            <i class="ion-ios7-briefcase-outline"></i>
-                            <h4>💼 Freelancers & Talent</h4>
-                            <p>Professionals working here during their project/event.</p>
-                        </div>
-                    </div>
-                    <div class="col-sm-4">
-                        <div class="audience-item">
-                            <i class="ion-ios7-people-outline"></i>
-                            <h4>✨ Long-term Tourists</h4>
-                            <p>Travelers looking for a 2+ month in-depth local experience.</p>
-                        </div>
-                    </div>
+    <section id="testimonials" class="dark-wrapper" style="background: #000; color: white;">
+      <div class="container inner text-center">
+        <h2 class="section-title mb-3">Real Stories</h2>
+        <p class="mb-5" style="font-size: 1.1rem; opacity: 0.8;">Real moments where our care changed the outcome — in life, travel, and urgency.</p>
+        <div class="row stories-grid">
+          <div class="col-lg-3 col-md-6 mb-4">
+            <div class="story-card">
+              <div class="story-image">
+                <img src="img/storis1.svg" alt="Harvey" class="img-fluid" />
+              </div>
+              <div class="story-content">
+                <h4 class="story-title">Crisis response: May, 2022</h4>
+                <div class="story-preview">
+                  <p>Client needed body armor and military equipment within 24 hours for a relative heading to the front line...</p>
                 </div>
-            </div>
-        </section>
-
-        <div
-            id="about"
-            class="light-wrapper"
-        >
-            <div class="container inner">
-                <div class="row story">
-                    <div class="col-sm-5">
-                        <img
-                            src="img/mainAva.JPG"
-                            class="img-responsive bottom-marged"
-                            alt="Yuliia Chornous"
-                        />
-                    </div>
-                    <div class="col-sm-7">
-                        <h2 class="section-title">Who are we?</h2>
-                        <p>
-                            <strong>Yuliia Chornous</strong> is an onboarding advisor with wide range of expertise and
-                            practical knowledge in supporting high ranking business owners and professionals in and
-                            outside Ukraine.
-                        </p>
-                        <ul class="text-left">
-                            <li>6+ years of executive/virtual/personal assistance</li>
-                            <li>
-                                Clients: CEOs (Investment banking, Web3, Cybersecurity), diplomats, small business
-                                owners
-                            </li>
-                            <li>5+ years in estate management in Kyiv</li>
-                            <li>4+ years in legal/medical/technical translation and proofreading</li>
-                            <li>3+ years practicing Corporate and Contract Law</li>
-                            <li>2+ years of Client Support and business management</li>
-                        </ul>
-                        <p>
-                            Teaming up with top professionals helps her deliver premium solutions in both everyday life
-                            and business matters.
-                        </p>
-                    </div>
+                <div class="story-full" style="display: none;">
+                  <p><strong>Harvey</strong></p>
+                  <p>Ukraine. May, 2022. Everything is super hectic. Most businesses hadn't got fully back to work yet. Harvey's cousin was taken to war. They asked for help with the body armour and list of things necessary at the front line. The only catch was that he went to the frontline next day. So basically we had less than 24 hours to find everything. And not only to find, but to deliver it to the small town in the central part of Ukraine.</p>
+                  <p>We were able to find the suppliers of the necessary equipment. Some of them opened their warehouses specially for us. And although we didn't deliver it to the above mentioned town, we were able to deliver it to the military unit the guy went to.</p>
                 </div>
+                <button class="story-toggle btn btn-link">Read more</button>
+              </div>
             </div>
+          </div>
+          <div class="col-lg-3 col-md-6 mb-4">
+            <div class="story-card">
+              <div class="story-image">
+                <img src="img/storis2.svg" alt="Jane" class="img-fluid" />
+              </div>
+              <div class="story-content">
+                <h4 class="story-title">Crisis response: May, 2022</h4>
+                <div class="story-preview">
+                  <p>Client needed estate sale assistance. Her broker had no luck finding good solutions...</p>
+                </div>
+                <div class="story-full" style="display: none;">
+                  <p><strong>Jane</strong></p>
+                  <p>Jane owned some commercial estate in Kyiv. She decided to sell it and asked for help. Her estate broker had not much luck in finding good solutions this she required some assistance. We were able not only to find good amount of clients during a short time, but also get a top of the market offer.</p>
+                </div>
+                <button class="story-toggle btn btn-link">Read more</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 mb-4">
+            <div class="story-card">
+              <div class="story-image">
+                <img src="img/storis3.svg" alt="Sunil" class="img-fluid" />
+              </div>
+              <div class="story-content">
+                <h4 class="story-title">Crisis response: May, 2022</h4>
+                <div class="story-preview">
+                  <p>Client missed connecting flight for important business trip, had to choose between meeting and son's birthday...</p>
+                </div>
+                <div class="story-full" style="display: none;">
+                  <p><strong>Sunil</strong></p>
+                  <p>Sunil was traveling for a business meeting in US from Spain with a layover in UK and Canada. He took his morning flight to UK. But missed the next flight leg. It was a pretty important business trip, because he even decided to miss his younger son's birthday for that. We tried to find a suitable flight to catch up the next one in Canada, but had no luck. And then my client decided to get back home to Spain to his children as sometimes it's just not meant to be. So we were fortunate to book the last ticket in the evening for him to come back home right on time to give a birthday hug to his little one and wish him a good night.</p>
+                </div>
+                <button class="story-toggle btn btn-link">Read more</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 mb-4">
+            <div class="story-card">
+              <div class="story-image">
+                <img src="img/storis4.svg" alt="Jeremy" class="img-fluid" />
+              </div>
+              <div class="story-content">
+                <h4 class="story-title">Crisis response: May, 2022</h4>
+                <div class="story-preview">
+                  <p>Client needed emergency evacuation plan from Ukraine before full-scale war started...</p>
+                </div>
+                <div class="story-full" style="display: none;">
+                  <p><strong>Jeremy</strong></p>
+                  <p>Jeremy lived in Ukraine before the full scale war started. He was a well known professional in career advising and due to the high level clients he worked with, he was obliged not to stay in the territories with active armored conflicts. Thus, back in November 2021, when US embassy started sending notices to their nationals, Jeremy's investors insisted that he left Ukraine. He really enjoyed living here and agreed with them that he'll provide them with an emergency plan for leaving the country in case of martial law. We provided him not only with one, but five options and routes to leave the country.</p>
+                  <p>As a result, not only he was able to leave Kyiv when the full scale invasion began, but also he was able to take eight people (women and kids) with him.</p>
+                </div>
+                <button class="story-toggle btn btn-link">Read more</button>
+              </div>
+            </div>
+          </div>
         </div>
+      </div>
+    </section>
 
-        <div
-            id="testimonials"
-            class="cyan-wrapper"
-        >
-            <div class="container inner text-center">
-                <h2 class="section-title">Testimonials</h2>
-                <div class="row">
-                    <div class="col-sm-4">
-                        <img
-                            src="img/review/review1.jpeg"
-                            class="img-responsive"
-                            alt="Review 1"
-                        />
-                    </div>
-                    <div class="col-sm-4">
-                        <img
-                            src="img/review/review2.jpeg"
-                            class="img-responsive"
-                            alt="Review 2"
-                        />
-                    </div>
-                    <div class="col-sm-4">
-                        <img
-                            src="img/review/review3.jpeg"
-                            class="img-responsive"
-                            alt="Review 3"
-                        />
-                    </div>
-                </div>
-            </div>
+    <section id="process" class="dark-wrapper" style="background: #000; color: white;">
+      <div class="container inner text-center">
+        <h2 class="section-title mb-3">Step by Step with Us</h2>
+        <p class="mb-5" style="font-size: 1.1rem; opacity: 0.8;">We keep things clear, personal, and tailored to you.</p>
+        <div class="step-by-step-image mb-4">
+          <img src="img/stepByStep.svg" alt="Step by Step Process" class="img-fluid"  />
         </div>
+      </div>
+    </section>
 
-        <section
-            id="services"
-            class="light-wrapper"
-        >
-            <div class="container inner text-center">
-                <h2 class="section-title">Support Packages</h2>
-                <div class="row">
-                    <div class="col-sm-6">
-                        <div class="service-box">
-                            <h4>📦 Package 1: "Essential Move-in"</h4>
-                            <p>
-                                A comprehensive support package for those settling into Ukraine for the first time.
-                                Includes: assistance with paperwork, apartment search, basic orientation, and welcome
-                                support during the first 7 days.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="col-sm-6">
-                        <div class="service-box">
-                            <h4>🏠 Package 2: "Business & Lifestyle"</h4>
-                            <p>
-                                Tailored for professionals coming for long-term projects. Includes: legal/business
-                                setup, estate management, interpretation, local networking, and ongoing assistance
-                                throughout your stay.
-                            </p>
-                        </div>
-                    </div>
+   <section id="philosophy" class="dark-wrapper" style="background: #000000; color: white;">
+      <div class="container inner text-center">
+        <h2 class="section-title" style="color: white; font-size: 3.5rem; font-weight: 300; margin-bottom: 1rem;">Our philosophy</h2>
+        <p class="section-subtitle mb-5" style="color: rgba(255,255,255,0.8); font-size: 1.2rem; font-weight: 300;">Support that feels like family — from the moment you arrive.</p>
+        
+        <!-- Phone Carousel Container -->
+        <div class="phone-carousel-container">
+          <div class="phones-wrapper">
+            <!-- Phone 1 -->
+            <div class="phone-device phone-left">
+              <div class="phone-screen">
+                <div class="phone-background">
                 </div>
-            </div>
-        </section>
-        <section
-            id="philosophy"
-            class="cyan-wrapper"
-        >
-            <div class="container inner text-center">
-                <h2 class="section-title">Our Philosophy</h2>
-                <div class="philosophy-content">
-                    <p>
-                        We embrace every guest as family, ensuring they feel welcomed, supported, and understood on
-                        every step of their journey in Ukraine.
-                    </p>
-                    <p>
-                        Our approach combines personalized care, local expertise, and a deep respect for your individual
-                        needs—so you can feel at home wherever you go.
-                    </p>
+                <div class="testimonial-content">
+                  <img src="img/review/review1.jpeg" alt="Review 1" class="phone-bg-image" />
                 </div>
+              </div>
             </div>
-        </section>
-        <section
-            id="how"
-            class="light-wrapper"
-        >
-            <div class="container inner text-center">
-                <h2 class="section-title">How It Works</h2>
-                <div class="row how-steps">
-                    <div class="col-sm-4">
-                        <div class="step-box">
-                            <div class="step-icon"><i class="ion-ios7-person-outline"></i></div>
-                            <h4>Consultation</h4>
-                            <p>Free initial call to understand your goals and preferences.</p>
-                        </div>
-                    </div>
-                    <div class="col-sm-4">
-                        <div class="step-box">
-                            <div class="step-icon"><i class="ion-ios7-navigate-outline"></i></div>
-                            <h4>Personalized Plan</h4>
-                            <p>We design a tailored onboarding plan based on your needs.</p>
-                        </div>
-                    </div>
-                    <div class="col-sm-4">
-                        <div class="step-box">
-                            <div class="step-icon"><i class="ion-ios7-checkmark-outline"></i></div>
-                            <h4>Implementation</h4>
-                            <p>Hands-on help with relocation, logistics, and settling in.</p>
-                        </div>
-                    </div>
+            
+            <!-- Phone 2 (Center/Main) -->
+            <div class="phone-device phone-center">
+              <div class="phone-screen">
+                <div class="phone-background">
                 </div>
+                <div class="testimonial-content active">
+                  <img src="img/review/review2.jpeg" alt="Review 2" class="phone-bg-image" />
+                </div>
+              </div>
             </div>
-        </section>
-        <section
-            id="book"
-            class="cyan-wrapper"
-        >
-            <div class="container inner text-center">
-                <h2 class="section-title">Book a Consultation</h2>
-                <p>Ready to get started? Schedule a free 30‑minute call.</p>
-                <button class="btn btn-primary btn-lg">Book Your Call</button>
+            
+            <!-- Phone 3 -->
+            <div class="phone-device phone-right">
+              <div class="phone-screen">
+                <div class="phone-background">
+                </div>
+                <div class="testimonial-content">
+                  <img src="img/review/review3.jpeg" alt="Review 3" class="phone-bg-image" />
+                </div>
+              </div>
             </div>
-        </section>
+            
+            <!-- Phone 4 (Hidden initially) -->
+            <div class="phone-device phone-hidden-left">
+              <div class="phone-screen">
+                <div class="phone-background">
+                </div>
+                <div class="testimonial-content">
+                  <img src="img/review/review4.jpeg" alt="Review 4" class="phone-bg-image" />
+                </div>
+              </div>
+            </div>
+            
+            <!-- Phone 5 (Hidden initially) -->
+            <div class="phone-device phone-hidden-right">
+              <div class="phone-screen">
+                <div class="phone-background">
+                </div>
+                <div class="testimonial-content">
+                  <img src="img/review/review5.jpeg" alt="Review 5" class="phone-bg-image" />
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Scroll Indicator -->
+          <div class="scroll-indicator">
+            Drag to explore testimonials
+          </div>
+        </div>
+        
+        <div class="philosophy-content" style="max-width: 900px; margin: 0 auto; padding: 20px;">
+          <p style="color: rgba(255,255,255,0.9); font-size: 1.1rem; line-height: 1.8; font-weight: 300;">
+            We are a family-first service. We believe that true support feels like care from someone who loves you. We want our clients to feel this — whether they've had that in their life before or not. We carry the energy of Ukraine's land and nature, and we want you to feel it too — the moment you step in.
+          </p>
+        </div>
+      </div>
+    </section>
+    <section id="about" class="about-section">
+      <div class="container">
+        <div class="about-content">
+          <!-- Main title centered above everything -->
+          <h2 class="section-main-title">Meet Your Advisor</h2>
+          <p class="section-main-subtitle">If your life or business needs premium support — you're in the right place.</p>
+          
+          <div class="about-layout">
+            <!-- Left side - Blue square with image -->
+            <div class="about-image-card">
+              <img src="img/yulia.svg" alt="Yuliia Chornous" class="about-image" />
+            </div>
+            
+            <!-- Right side - Text content -->
+            <div class="about-text-content">
+              <h3 class="about-name">Yuliia Chornous</h3>
+              <p class="about-role">Founder & Onboarding Advisor.</p>
+              
+              <p class="about-description">
+                She brings a wide range of expertise and practical knowledge in supporting high-ranking business owners and professionals in and outside Ukraine.
+              </p>
+              
+              <h4 class="about-expertise-title">A deeply trusted professional with wide-ranging expertise:</h4>
+              
+              <ul class="about-experience-list">
+                <li>6+ years as executive/personal/virtual assistant</li>
+                <li>Worked with high-level CEOs, diplomats, and founders</li>
+                <li>5+ years in Kyiv estate management</li>
+                <li>4+ years of business/legal/medical translation</li>
+                <li>3+ years in corporate and contract law</li>
+                <li>2+ years in small business & client support</li>
+              </ul>
+              
+              <p class="about-footer">
+                <em>// Backed by a powerful network of vetted experts. If your life or business needs premium support — you're in the right place //</em>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-        <footer
-            id="footer"
-            class="dark-wrapper"
-        >
-            <div class="container inner">
-                <div class="row">
-                    <div class="col-sm-4">&copy; Copyright Onboarding Ukraine 2025</div>
-                    <div class="col-sm-4">
-                        <ul>
-                            <li><a href="#">Privacy Policy</a></li>
-                            <li><a href="#">Terms and Conditions</a></li>
-                        </ul>
-                    </div>
-                    <div class="col-sm-4">
-                        <div class="social-bar">
-                            <a
-                                href="#"
-                                class="ion-social-facebook"
-                            ></a>
-                            <a
-                                href="#"
-                                class="ion-social-instagram"
-                            ></a>
-                            <a
-                                href="#"
-                                class="ion-social-linkedin"
-                            ></a>
-                        </div>
-                    </div>
+    <!-- Modal -->
+    <div class="modal fade" id="calendlyModal" tabindex="-1" role="dialog" aria-labelledby="calendlyModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered" role="document">
+        <div class="modal-content">
+        <div class="modal-header">
+            <h5 class="modal-title" id="calendlyModalLabel">Book Your Call</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+            </button>
+        </div>
+        <div class="modal-body">
+            <!-- Calendly inline widget -->
+            <div class="calendly-inline-widget" data-url="https://calendly.com/onboarding-ukraine/30min" style="min-width:320px;height:630px;"></div>
+        </div>
+        </div>
+    </div>
+    </div>
+    
+    <!-- Combined Book and Footer Section -->
+    <div class="book-footer-container">
+      <section id="book">
+        <div class="container">
+          <h2 style="font-size: 3rem; font-weight: 300; margin-bottom: 1rem; color: white;">Book consultation</h2>
+          <p style="font-size: 1.3rem; color: rgba(255,255,255,0.8); margin-bottom: 0;">Not sure where to start? We're here for you.</p>
+        </div>
+      </section>
+      
+      <!-- Footer -->
+      <footer class="footer-main">
+        <div class="container">
+          <div class="row">
+            <!-- Left Column - Logo and Description -->
+            <div class="col-lg-4 col-md-6 mb-5">
+              <div class="footer-brand">
+                <div class="footer-logo">
+                  <img src="img/designer.svg" alt="designer">
                 </div>
+                <p class="footer-description">
+                  Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.
+                </p>
+                <!-- Social Icons -->
+                <div class="footer-social">
+                  <a href="#" class="social-link">
+                    <img src="img/link.svg" alt="linkedin" class="social-icon">
+                  </a>
+                  <a href="#" class="social-link">
+                    <img src="img/facebook.svg" alt="facebook" class="social-icon">
+                  </a>
+                  <a href="#" class="social-link">
+                    <img src="img/telegram.svg" alt="twitter" class="social-icon">
+                  </a>
+                  <a href="#" class="social-link">
+                    <img src="img/youtube.svg" alt="youtube" class="social-icon">
+                  </a>
+                </div>
+              </div>
             </div>
-        </footer>
+            
+            <!-- Quick Links Column -->
+            <div class="col-lg-2 col-md-3 col-sm-6 mb-4">
+              <h4 class="footer-heading">Quick link</h4>
+              <ul class="footer-links">
+                <li><a href="#header">Home</a></li>
+                <li><a href="#services">Service</a></li>
+                <li><a href="#process">Projects</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#testimonials">Client</a></li>
+                <li><a href="#book">Contact</a></li>
+              </ul>
+            </div>
+            
+            <!-- Important Links Column -->
+            <div class="col-lg-3 col-md-3 col-sm-6 mb-4">
+              <h4 class="footer-heading">Important</h4>
+              <ul class="footer-links">
+                <li><a href="#">Career</a></li>
+                <li><a href="#">Terms & Conditions</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Cookies Policy</a></li>
+                <li><a href="#">Social Work</a></li>
+              </ul>
+            </div>
+            
+            <!-- Contacts Column -->
+            <div class="col-lg-3 col-md-6 mb-4">
+              <h4 class="footer-heading">Contacts</h4>
+              <div class="footer-contacts">
+                <div class="contact-item">
+                  <div class="contact-icon">
+                    <i class="fas fa-phone" style="color: white; font-size: 16px;"></i>
+                  </div>
+                  <span>+223 456 789</span>
+                </div>
+                <div class="contact-item">
+                  <div class="contact-icon">
+                    <i class="fas fa-envelope" style="color: white; font-size: 16px;"></i>
+                  </div>
+                  <span>example@gmail.com</span>
+                </div>
+                <div class="contact-item">
+                  <div class="contact-icon address">
+                    <i class="fas fa-map-marker-alt" style="color: white; font-size: 16px;"></i>
+                  </div>
+                  <span>6391 Elgin St. Celina,<br>Delaware</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Copyright -->
+          <div class="footer-bottom">
+            <p>Copyright 2022 | All Rights Reserved</p>
+          </div>
+        </div>
+      </footer>
+    </div>
 
-        <script src="js/jquery-2.1.3.min.js"></script>
-        <script>
-            window.jQuery || document.write('<script src="js/vendor/jquery-1.11.0.min.js"><\/script>');
-        </script>
-        <script src="js/jquery.actual.min.js"></script>
-        <script src="js/jquery.scrollTo.min.js"></script>
-        <script src="js/vendor/bootstrap.min.js"></script>
-        <script src="js/main.js"></script>
-    </body>
+    <script>
+      window.jQuery || document.write('<script src="js/vendor/jquery-1.11.0.min.js"><\/script>');
+    </script>
+    <script src="js/jquery-2.1.3.min.js"></script>
+    <script src="js/jquery.actual.min.js"></script>
+    <script src="js/jquery.scrollTo.min.js"></script>
+    <script src="js/vendor/bootstrap.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom Accordion Script -->
+    <script>
+      $(document).ready(function() {
+        $('.accordion-header').click(function() {
+          var target = $(this).attr('data-target');
+          var content = $(target);
+          var icon = $(this).find('.accordion-icon');
+          
+          // Close all other accordions
+          $('.accordion-content').not(content).removeClass('show').slideUp(300);
+          $('.accordion-icon').not(icon).css('transform', 'rotate(0deg)');
+          
+          // Toggle current accordion
+          if (content.hasClass('show')) {
+            content.removeClass('show').slideUp(300);
+            icon.css('transform', 'rotate(0deg)');
+          } else {
+            content.addClass('show').slideDown(300);
+            icon.css('transform', 'rotate(45deg)');
+          }
+        });
+        
+        // Story toggle functionality
+        function toggleStory(card) {
+          var preview = card.find('.story-preview');
+          var full = card.find('.story-full');
+          var button = card.find('.story-toggle');
+          
+          if (full.is(':visible')) {
+            full.slideUp(300);
+            preview.slideDown(300);
+            button.text('Read more');
+          } else {
+            preview.slideUp(300);
+            full.slideDown(300);
+            button.text('Read less');
+          }
+        }
+        
+        $('.story-toggle').click(function(e) {
+          e.stopPropagation(); // Prevent card click event
+          var card = $(this).closest('.story-card');
+          toggleStory(card);
+        });
+        
+        $('.story-card').click(function() {
+          toggleStory($(this));
+        });
+        
+        // Phone Carousel functionality with drag/swipe (no wheel scroll)
+        let currentSlide = 0;
+        const totalSlides = 5;
+        const phones = $('.phone-device');
+        let isDragging = false;
+        let startX = 0;
+        let currentX = 0;
+        let hasMoved = false; // Track if user actually moved during touch
+        
+        function updateCarousel() {
+          // Remove all position classes
+          phones.removeClass('phone-center phone-left phone-right phone-hidden-left phone-hidden-right');
+          $('.testimonial-content').removeClass('active');
+          
+          // Position phones based on current slide
+          phones.each(function(index) {
+            const phone = $(this);
+            const content = phone.find('.testimonial-content');
+            
+            if (index === currentSlide) {
+              phone.addClass('phone-center');
+              content.addClass('active');
+            } else if (index === (currentSlide - 1 + totalSlides) % totalSlides) {
+              phone.addClass('phone-left');
+            } else if (index === (currentSlide + 1) % totalSlides) {
+              phone.addClass('phone-right');
+            } else if (index === (currentSlide - 2 + totalSlides) % totalSlides) {
+              phone.addClass('phone-hidden-left');
+            } else if (index === (currentSlide + 2) % totalSlides) {
+              phone.addClass('phone-hidden-right');
+            }
+          });
+        }
+        
+        function nextSlide() {
+          currentSlide = (currentSlide + 1) % totalSlides;
+          updateCarousel();
+        }
+        
+        function prevSlide() {
+          currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+          updateCarousel();
+        }
+        
+        // Touch/swipe support for mobile only
+        $('.phone-carousel-container').on('touchstart', function(e) {
+          startX = e.originalEvent.touches[0].clientX;
+          currentX = startX; // Initialize currentX to startX
+          hasMoved = false; // Reset movement flag
+          $('.phone-carousel-container').addClass('touching');
+        });
+        
+        $('.phone-carousel-container').on('touchmove', function(e) {
+          currentX = e.originalEvent.touches[0].clientX;
+          const diffX = startX - currentX;
+          
+          // Mark that user has moved
+          if (Math.abs(diffX) > 5) {
+            hasMoved = true;
+          }
+          
+          // Visual feedback during touch
+          if (Math.abs(diffX) > 20) {
+            $('.phone-carousel-container').addClass('dragging');
+          }
+          
+          // Prevent page scroll during horizontal swipe
+          if (Math.abs(diffX) > 10) {
+            e.preventDefault();
+          }
+        });
+        
+        $('.phone-carousel-container').on('touchend', function(e) {
+          $('.phone-carousel-container').removeClass('touching dragging');
+          
+          const diffX = startX - currentX;
+          const threshold = 50; // Minimum swipe distance
+          
+          // Only trigger slide change if user actually moved AND distance is above threshold
+          if (hasMoved && Math.abs(diffX) > threshold) {
+            if (diffX > 0) {
+              nextSlide();
+            } else {
+              prevSlide();
+            }
+          }
+          // If no movement or distance too small (just a tap), do nothing
+          
+          startX = 0;
+          currentX = 0;
+          hasMoved = false;
+        });
+        
+        // Mouse drag functionality (desktop)
+        $('.phone-carousel-container').on('mousedown', function(e) {
+          isDragging = true;
+          startX = e.clientX;
+          $(this).css('cursor', 'grabbing');
+          e.preventDefault();
+        });
+        
+        $(document).on('mousemove', function(e) {
+          if (!isDragging) return;
+          
+          currentX = e.clientX;
+          const diffX = startX - currentX;
+          
+          // Visual feedback during drag
+          if (Math.abs(diffX) > 20) {
+            $('.phone-carousel-container').addClass('dragging');
+          }
+        });
+        
+        $(document).on('mouseup', function(e) {
+          if (!isDragging) return;
+          
+          isDragging = false;
+          $('.phone-carousel-container').css('cursor', 'grab').removeClass('dragging');
+          
+          const diffX = startX - currentX;
+          const threshold = 50;
+          
+          if (Math.abs(diffX) > threshold) {
+            if (diffX > 0) {
+              nextSlide();
+            } else {
+              prevSlide();
+            }
+          }
+          
+          startX = 0;
+          currentX = 0;
+        });
+        
+        // Auto-play carousel (slower)
+        let autoPlay = setInterval(nextSlide, 7000);
+        
+        // Pause auto-play on interaction
+        $('.phone-carousel-container').hover(
+          function() { clearInterval(autoPlay); },
+          function() { autoPlay = setInterval(nextSlide, 7000); }
+        );
+        
+        // Initialize carousel
+        updateCarousel();
+      });
+    </script>
+  </body>
 </html>
